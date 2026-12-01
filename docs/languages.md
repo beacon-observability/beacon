@@ -139,7 +139,7 @@ references and may change with ongoing development.
 ## Python
 
 Beacon Python maintains a standalone downstream copy of the complete OpenTelemetry Python Contrib
-source and is not a GitHub fork. The current official release is `1.4.0`, publishing matching
+source and is not a GitHub fork. The current official release is `1.5.0`, publishing matching
 `beacon-otel` and optional `beacon-profiling` distributions. The versioned release notes and source
 provenance records in the language repository define its Contrib `v0.66b2` / Core `v1.45.2` baseline and published scope.
 The former `gtrace` distribution is not a Beacon release.
@@ -151,30 +151,28 @@ Event time moves to native `time_unix_nano`; finding occurrence identity moves t
 dependencies, and correlation keep their v2 paths. Consumers must coordinate this migration;
 historical 1.3.0 SIEM records retain their original decoder. Diagnostic JSONL retains native
 metadata outside its `body` string. Fingerprint v1 is unchanged. Security supports standard-GIL
-CPython 3.11–3.14.
+CPython 3.11–3.14. Version 1.5.0 adds the `language_version` LogRecord attribute to findings and runtime SBOM records and supports synchronous and asynchronous HTTPX 0.29 clients.
 
 Individual instrumentation extras and `[all]` cover 51 plugins, while profiling remains a separate
 extra. The protected release workflow built and tested both distributions before publication.
-Public-index checks on CPython 3.14.3 verified base, selected, all, and all-plus-profiling installs,
-dependency consistency, zero-code startup, and no default local files. The four GitHub Release
-assets match their PyPI SHA-256 digests. Candidate wheels passed 20 package, 281 Security,
-and 116 Profiling tests, plus five package subtests. A real Flask request reached a local
-Collector with finding, inventory, and Trace data under the native log binding. These checks
-do not establish production-backend acceptance.
+The release workflow verifies package metadata and runs package, Security, and Profiling tests.
+A clean installation of the public PyPI wheels on CPython 3.14.3 verified the zero-code CLI, and a local
+Collector received Security findings and runtime SBOM with the Python runtime version, along with traces.
+The four GitHub Release assets match their PyPI SHA-256 digests.
 Profiling retains the multipart pprof `http` exporter and the `file` exporter; follow the versioned
 migration notes for the changes from the 1.2.6 OTLP configuration.
 
 | Item | Entry point |
 | --- | --- |
 | Source repository | [beacon-observability/beacon-python](https://github.com/beacon-observability/beacon-python) |
-| Current release | [Beacon Python 1.4.0](https://github.com/beacon-observability/beacon-python/releases/tag/v1.4.0) |
-| Published packages | [`beacon-otel==1.4.0`](https://pypi.org/project/beacon-otel/1.4.0/) and [`beacon-profiling==1.4.0`](https://pypi.org/project/beacon-profiling/1.4.0/) |
-| Installation and Security usage | [Beacon Python 1.4.0 usage guide](https://github.com/beacon-observability/beacon-python/blob/v1.4.0/beacon-otel/README.md) |
-| Kubernetes Deployment example | [Beacon Python 1.4.0 Kubernetes example](https://github.com/beacon-observability/beacon-python/blob/v1.4.0/beacon-otel/examples/kubernetes/deployment.yaml) |
-| Release validation | [Beacon Python 1.4.0 build, tests and publication](https://github.com/beacon-observability/beacon-python/actions/runs/45799030738) |
+| Current release | [Beacon Python 1.5.0](https://github.com/beacon-observability/beacon-python/releases/tag/v1.5.0) |
+| Published packages | [`beacon-otel==1.5.0`](https://pypi.org/project/beacon-otel/1.5.0/) and [`beacon-profiling==1.5.0`](https://pypi.org/project/beacon-profiling/1.5.0/) |
+| Installation and Security usage | [Beacon Python 1.5.0 usage guide](https://github.com/beacon-observability/beacon-python/blob/v1.5.0/beacon-otel/README.md) |
+| Kubernetes Deployment example | [Beacon Python 1.5.0 Kubernetes example](https://github.com/beacon-observability/beacon-python/blob/v1.5.0/beacon-otel/examples/kubernetes/deployment.yaml) |
+| Release validation | [Beacon Python 1.5.0 build, tests and publication](https://github.com/beacon-observability/beacon-python/actions/runs/46589205960) |
 | Earlier Security verification | [Beacon Python 1.2.3 public-artifact verification](https://github.com/beacon-observability/beacon-python/blob/08dcc4f31f50b7610435b88f23d9cd4b1353e9b1/beacon/validation/1.2.3.md) |
 | Development guide | [Beacon Python development entry](https://github.com/beacon-observability/beacon-python/blob/main/beacon/README.md) |
-| Source provenance | [Release source baseline](https://github.com/beacon-observability/beacon-python/blob/v1.4.0/beacon/upstream.lock.json) |
+| Source provenance | [Release source baseline](https://github.com/beacon-observability/beacon-python/blob/v1.5.0/beacon/upstream.lock.json) |
 | Upstream maintenance | [OpenTelemetry synchronization process](https://github.com/beacon-observability/beacon-python/blob/main/beacon/UPSTREAM.md) |
 | Release preparation | [Release prerequisites](https://github.com/beacon-observability/beacon-python/blob/main/beacon/RELEASING.md) |
 
