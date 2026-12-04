@@ -22,6 +22,7 @@ Project entry points and current status are maintained in
 - [OBI eBPF instrumentation](docs/languages.md#obi-ebpf-instrumentation): development repository, upstream baseline, and current status.
 - [Rumable browser RUM](docs/languages.md#rumable-browser-rum): browser monitoring, GitHub downloads, and the English configuration page.
 - [Beacon Security Specification](https://github.com/beacon-observability/beacon-security-spec): the shared, language-neutral development contract for Security events, identity, configuration, fingerprints, and runtime SBOM data. It is not an implementation or release commitment.
+- [Profiling service identity](docs/profiling-service-identity.md): the shared development contract for service labels in Beacon profiles.
 - [Maintenance Principles](docs/maintenance.md): repository boundaries, upstream synchronization, and release requirements.
 - [New Language Onboarding and Initial Release Guide](docs/language-onboarding.md): a reusable decision and validation guide for future languages.
 - [Roadmap](docs/roadmap.md): future development directions, not commitments to supported capabilities or delivery dates.

@@ -4,6 +4,7 @@
 
 | Content | Maintained in |
 | --- | --- |
+| Shared contract for Profiling service identity | [Profiling service identity](profiling-service-identity.md) |
 | Product overview, language entry points, cross-language support status, and shared principles | `beacon` |
 | Language source, enhancements, configuration, tests, upstream baseline, builds, and releases | The corresponding language repository |
 | Shared contract for Beacon Security events, identity, configuration, fingerprints, and runtime SBOM data | [beacon-security-spec](https://github.com/beacon-observability/beacon-security-spec) |
