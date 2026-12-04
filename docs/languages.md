@@ -1,5 +1,7 @@
 # Language, eBPF, and Browser Projects
 
+> Historical reference. See [Beacon Docs](https://beacon-observability.github.io/docs/) and the corresponding component releases for current information.
+
 This page is the authoritative index of Beacon runtime agents, tracing SDKs, the OBI eBPF instrumentation project, and the Rumable browser RUM project. Implementation approaches, feature scopes, and release schedules may differ by component. Support for one Beacon component or its upstream project must not be inferred for another.
 
 Before onboarding a new language, use the [New Language Onboarding and Initial Release Guide](language-onboarding.md) to determine its maintenance model and validation boundaries. Projects that have not been established do not receive placeholder repository or installation links here.

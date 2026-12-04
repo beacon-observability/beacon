@@ -1,5 +1,7 @@
 # New Language Onboarding and Initial Release Guide
 
+> Historical reference. See [the onboarding guide in beacon-spec](https://github.com/beacon-observability/beacon-spec/blob/main/docs/language-onboarding.md) for current information.
+
 This guide captures a reusable decision sequence learned while preparing the Java, Python, and PHP projects. It is not a mandatory implementation template for every language, nor does it imply that any language under evaluation has an established project, supported capabilities, or a committed release plan. Language-specific baselines, commands, tests, and release procedures belong in the repositories linked from [Language Projects](languages.md).
 
 ## Define Boundaries Before Creating a Repository
