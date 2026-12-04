@@ -1,5 +1,7 @@
 # Roadmap
 
+> Historical reference. See [the corresponding component repositories](https://github.com/beacon-observability) for current information.
+
 This page records development directions. It does not represent supported capabilities or committed delivery dates. Concrete tasks, owners, and progress are maintained in the corresponding projects.
 
 ## Near Term: Maintain and Expand Beacon Java

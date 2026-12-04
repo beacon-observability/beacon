@@ -1,5 +1,7 @@
 # Profiling service identity
 
+> Historical reference. See [the Profiling contract in beacon-spec](https://github.com/beacon-observability/beacon-spec/blob/main/spec/profiling-service-identity.md) for current information.
+
 This development contract defines how Beacon Profiling producers and receivers represent service name, deployment environment, and application version. Consistent labels let consumers group profiles by the same service identity used for other signals. Each implementation tracks release support independently.
 
 ## Upload identity

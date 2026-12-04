@@ -1,5 +1,7 @@
 # Maintenance Principles
 
+> Historical reference. See [the maintenance principles in beacon-spec](https://github.com/beacon-observability/beacon-spec/blob/main/docs/maintenance.md) for current information.
+
 ## Repository Responsibilities
 
 | Content | Maintained in |
